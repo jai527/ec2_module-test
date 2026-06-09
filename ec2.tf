@@ -7,6 +7,7 @@ module "ec2" {
     sg_ids = ["sg-0e01ba5d176e35cd6"]
     tags = {
         name = "roboshop-dev-catalogue"
+        
     }
 
 }
